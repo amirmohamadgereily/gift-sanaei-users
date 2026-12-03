@@ -1,18 +1,7 @@
-#!/usr/bin/env bash
-# Installer for gift-sanaei-users (Sanaei 3x-ui gift tool).
-#
-#   bash <(curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/gift-sanaei-users/main/install.sh)
-#   bash <(curl -fsSL .../install.sh) update
-#   bash <(curl -fsSL .../install.sh) uninstall [--purge]
-#
-# Environment overrides:
-#   GIFT_REF=v1.0.0        Install a tag/branch/commit instead of "main"
-#   GIFT_BASE_URL=https://mirror.example/path
-#                          Download gift_expiration.sh from another location (mirror)
 set -Eeuo pipefail
 umask 022
 
-REPO="YOUR_GITHUB_USERNAME/gift-sanaei-users"
+REPO="gift-sanaei-users/gift-sanaei-users"
 REF="${GIFT_REF:-main}"
 BASE_URL="${GIFT_BASE_URL:-https://raw.githubusercontent.com/$REPO/$REF}"
 DEST="/usr/local/bin/gift-sanaei-users"
