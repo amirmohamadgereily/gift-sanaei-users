@@ -27,16 +27,16 @@
 با کاربر root:
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/gift-expiration/main/install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/gift-sanaei-users/main/install.sh)
 ```
 
 با کاربر عادی که sudo دارد:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/gift-expiration/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/gift-sanaei-users/main/install.sh | sudo bash
 ```
 
-این دستور، فرمان `/usr/local/bin/gift-expiration` را نصب می‌کند. قبل از اجرای هر اسکریپتی با دسترسی root، فایل `install.sh` را بخوان.
+این دستور، فرمان `/usr/local/bin/gift-sanaei-users` را نصب می‌کند. قبل از اجرای هر اسکریپتی با دسترسی root، فایل `install.sh` را بخوان.
 
 - **آپدیت:** همین دستور نصب را دوباره اجرا کن، یا بعد از آدرس اسکریپت کلمه `update` را اضافه کن.
 - **نصب یک نسخه مشخص:** `GIFT_REF=v1.0.0 bash <(curl -fsSL .../install.sh)`
@@ -45,12 +45,12 @@ curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/gift-expiratio
 ## استفاده
 
 ```bash
-sudo gift-expiration                     # منوی تعاملی (پیش‌نمایش / اعمال)
-sudo gift-expiration 7 --dry-run         # پیش‌نمایش: افزودن ۷ روز
-sudo gift-expiration 7                   # افزودن ۷ روز (تأیید می‌خواهد)
-sudo gift-expiration --gb 5 --dry-run    # پیش‌نمایش: افزودن ۵ گیگ به حجم‌های محدود
-sudo gift-expiration --days 10 --gb 5    # افزودن هر دو
-sudo gift-expiration 30 --force          # هدیه دوم، عمداً، بعد از یک هدیه موفق
+sudo gift-sanaei-users                     # منوی تعاملی (پیش‌نمایش / اعمال)
+sudo gift-sanaei-users 7 --dry-run         # پیش‌نمایش: افزودن ۷ روز
+sudo gift-sanaei-users 7                   # افزودن ۷ روز (تأیید می‌خواهد)
+sudo gift-sanaei-users --gb 5 --dry-run    # پیش‌نمایش: افزودن ۵ گیگ به حجم‌های محدود
+sudo gift-sanaei-users --days 10 --gb 5    # افزودن هر دو
+sudo gift-sanaei-users 30 --force          # هدیه دوم، عمداً، بعد از یک هدیه موفق
 ```
 
 | گزینه | معنی |
@@ -76,7 +76,7 @@ sudo gift-expiration 30 --force          # هدیه دوم، عمداً، بعد
 نکته‌ها:
 
 - آدرس `http://` به یک سرور غیرمحلی، توکن را بدون رمزنگاری می‌فرستد. اسکریپت هشدار می‌دهد ولی ادامه می‌دهد.
-- برای پنل با گواهی self-signed اسکریپت را با `GIFT_INSECURE_TLS=1 gift-expiration ...` اجرا کن.
+- برای پنل با گواهی self-signed اسکریپت را با `GIFT_INSECURE_TLS=1 gift-sanaei-users ...` اجرا کن.
 - API token دسترسی کامل ادمین دارد. وقتی کارت تمام شد آن را از پنل حذف کن.
 
 ## مدل ایمنی
@@ -90,8 +90,8 @@ sudo gift-expiration 30 --force          # هدیه دوم، عمداً، بعد
 ## حذف
 
 ```bash
-sudo gift-expiration --uninstall           # فقط حذف دستور
-sudo gift-expiration --uninstall --purge   # state و log را هم پاک می‌کند (تأیید می‌خواهد)
+sudo gift-sanaei-users --uninstall           # فقط حذف دستور
+sudo gift-sanaei-users --uninstall --purge   # state و log را هم پاک می‌کند (تأیید می‌خواهد)
 ```
 
 یا با installer: `bash <(curl -fsSL .../install.sh) uninstall`.
@@ -101,7 +101,7 @@ sudo gift-expiration --uninstall --purge   # state و log را هم پاک می�
 
 | مسیر | کاربرد |
 | --- | --- |
-| `/usr/local/bin/gift-expiration` | دستور نصب‌شده. |
+| `/usr/local/bin/gift-sanaei-users` | دستور نصب‌شده. |
 | `/var/lib/gift-expiration/` | فایل‌های `last-success.txt` و `pending.txt`. |
 | `/var/backups/x-ui-gifts/` | بکاپ‌های دیتابیس که قبل از هر هدیه گرفته می‌شوند. |
 | `/var/log/gift-expiration.log` | لاگ اجرا (فقط root). |
