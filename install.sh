@@ -1,7 +1,7 @@
 set -Eeuo pipefail
 umask 022
 
-REPO="gift-sanaei-users/gift-sanaei-users"
+REPO="amirmohamadgereily/gift-sanaei-users"
 REF="${GIFT_REF:-main}"
 BASE_URL="${GIFT_BASE_URL:-https://raw.githubusercontent.com/$REPO/$REF}"
 DEST="/usr/local/bin/gift-sanaei-users"
