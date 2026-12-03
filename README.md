@@ -27,13 +27,13 @@
 با کاربر root:
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/gift-sanaei-users/main/install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/amirmohamadgereily/gift-sanaei-users/main/install.sh)
 ```
 
 با کاربر عادی که sudo دارد:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/gift-sanaei-users/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/amirmohamadgereily/gift-sanaei-users/main/install.sh | sudo bash
 ```
 
 این دستور، فرمان `/usr/local/bin/gift-sanaei-users` را نصب می‌کند. قبل از اجرای هر اسکریپتی با دسترسی root، فایل `install.sh` را بخوان.
